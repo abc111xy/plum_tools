@@ -115,7 +115,7 @@ uv run pre-commit run --all-files --show-diff-on-failure
 - `pssh` -> `plum_tools.cli.pssh:main`：根据 IP 简写或 `~/.ssh/config` 别名拼接并执行 SSH 登录命令。
 - `pping` -> `plum_tools.cli.pping:main`：并发 ping 指定网段内的 1-254 地址，输出可达 IP。
 - `pipmi` -> `plum_tools.cli.pipmi:main`：先 SSH 到登录机，再对目标机器执行 `ipmitool` 命令。
-- `prn` -> `plum_tools.cli.prn:main`：基于 rsync 上传/下载项目文件，配置来自 `~/.config/plum_tools/config.yaml` 或命令行参数。
+- `prn` -> `plum_tools.cli.prn:main`：基于 rsync 上传/下载项目文件，配置来自 `~/.config/plum/config.yaml` 或命令行参数。
 - `pfind_imports` -> `plum_tools.cli.pfind_imports:main`：用 AST 扫描 Python import，按标准库/第三方库筛选输出。
 
 命令入口统一位于 `src/plum_tools/cli/`，实现放在对应业务模块或内部子包。共享参数解析来自 `src/plum_tools/utils/parser.py`。
@@ -124,7 +124,7 @@ uv run pre-commit run --all-files --show-diff-on-failure
 
 核心配置在 `src/plum_tools/utils/constants.py`：
 
-- `PathConfig.PLUM_YML_PATH` 指向用户家目录下的 `~/.config/plum_tools/config.yaml`。
+- `PathConfig.PLUM_YML_PATH` 指向用户家目录下的 `~/.config/plum/config.yaml`。
 - `src/plum_tools/config.yaml` 是示例配置，包含默认 SSH 配置、`host_type_*` 网段前缀、IPMI 偏移和项目同步配置。
 - `GitCommand`、`OsCommand`、`SSHConfig` 集中维护 shell/git/ssh 相关常量。
 

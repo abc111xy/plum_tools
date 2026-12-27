@@ -71,7 +71,7 @@ agent_usage_report --client claude codex
 
 ## 配置
 
-SSH、同步等工具使用 `~/.config/plum_tools/config.yaml`，格式可参考
+SSH、同步等工具使用 `~/.config/plum/config.yaml`，格式可参考
 [示例配置](src/plum_tools/config.yaml)。SSH 别名读取 `~/.ssh/config`。
 
 ## 开发

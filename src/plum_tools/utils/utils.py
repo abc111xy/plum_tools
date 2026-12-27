@@ -119,7 +119,7 @@ class YmlConfig:
         """解析配置程序依赖的配置yml文件
 
         :param yml_path 项目依赖的yml配置文件路径
-        :example yml_path ~/.config/plum_tools/config.yaml
+        :example yml_path ~/.config/plum/config.yaml
 
         :return yml配置文件内容
         """
